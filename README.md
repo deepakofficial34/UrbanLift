@@ -317,15 +317,6 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## 📝 License
 
-This project is licensed under the ISC License.
 
-## 👨‍💻 Author
-
-UrbanLift Development Team
-
----
-
-**Note:** Make sure to keep your `.env` files secure and never commit them to version control. The `.gitignore` file is already configured to exclude these files.
 
